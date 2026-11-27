@@ -35,6 +35,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 - `screenshots/` — real renders of the site taken in a browser.
 - `vendor/makefun-frontend.ts` — make.fun's dossier library, unchanged.
 - `main.ts` — the entrypoint that copies the site and writes `dossier.json`.
+  It validates the deal data (at least six deals, every required key set) before handing the entry in.
 - `serve.ts` — a tiny static server for local testing.
 
 ## Methodology

@@ -20,7 +20,8 @@ import { buildDossier } from './vendor/makefun-frontend.ts';
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-// The app/ files a first load of index.html needs. If any is missing the site would render broken, so fail
+// The app/ files a first load of index.html needs. Kept explicit so a dropped file fails here,
+// not in front of a judge. The dossier builder below copies the same set to /output. If any is missing the site would render broken, so fail
 // loudly here rather than hand in a dossier of an empty page.
 const REQUIRED_APP_FILES = ['index.html', 'style.css', 'main.js', 'views.js', 'scoring.js', 'data.js'];
 for (const name of REQUIRED_APP_FILES) {
