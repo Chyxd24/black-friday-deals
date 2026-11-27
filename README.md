@@ -1,5 +1,11 @@
 # BF deals — checked by an agent
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Chyxd24/black-friday-deals/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Chyxd24/black-friday-deals/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
+Built for [make.fun](https://make.fun)'s Black Friday deal finder bounty, `black-friday-deal-finder-01`.
+
 A static Black Friday & Cyber Monday deal finder for shoppers. Eight deals, each read by an agent
 on the maker's own product page on 2026-11-27, each with its product, store, a link out to the store,
 its sale price, its usual price, its discount, the time the price was checked, and a signal that says
