@@ -1,0 +1,151 @@
+:root {
+  --ink: #16181d;
+  --muted: #5b6270;
+  --line: #e3e6eb;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --accent: #b3252c;
+  --strong: #1b7f4d;
+  --good: #1f5fbf;
+  --routine: #9a6b12;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 980px;
+  padding: 0 20px 56px;
+  font: 16px/1.55 system-ui, -apple-system, Segoe UI, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+  padding: 18px 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+header a {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+header a span { color: var(--ink); margin-left: 4px; }
+header .tag { color: var(--muted); font-size: 13px; }
+
+h1 { font-size: 26px; line-height: 1.2; margin: 24px 0 6px; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.filter { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+.filter--search { grid-column: 1 / -1; }
+.filter select,
+.filter input {
+  font: inherit;
+  color: var(--ink);
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  width: 100%;
+}
+
+.count { color: var(--muted); font-size: 14px; margin: 14px 0 6px; }
+
+.deals {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--line);
+  border-radius: 12px;
+}
+
+.card--strong { border-left-color: var(--strong); }
+.card--good { border-left-color: var(--good); }
+.card--routine { border-left-color: var(--routine); }
+
+.card__title { font-weight: 650; color: var(--ink); text-decoration: none; }
+.card__title:hover { color: var(--accent); }
+.card__store { color: var(--muted); font-size: 13px; }
+.card__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 18px; font-weight: 700; }
+.card__price s { color: var(--muted); font-weight: 400; font-size: 14px; }
+.card__price b { color: var(--accent); font-size: 14px; }
+.card__verdict { font-size: 13px; font-weight: 650; }
+.card--strong .card__verdict { color: var(--strong); }
+.card--good .card__verdict { color: var(--good); }
+.card--routine .card__verdict { color: var(--routine); }
+.card__why { color: var(--muted); font-size: 13px; }
+.empty { color: var(--muted); padding: 24px 0; }
+
+.back { display: inline-block; margin-top: 20px; color: var(--accent); text-decoration: none; }
+
+.detail {
+  padding: 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-top: 12px;
+}
+
+.detail dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 18px;
+  margin: 16px 0;
+}
+
+dt { font-weight: 650; color: var(--muted); }
+dd { margin: 0; }
+.detail blockquote {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border-left: 4px solid var(--line);
+  background: var(--bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 14px;
+}
+.buy { display: inline-block; padding: 11px 18px; background: var(--accent); color: #fff; border-radius: 9px; text-decoration: none; font-weight: 650; }
+.buy:hover { filter: brightness(0.92); }
+.detail__verdict { display: inline-block; margin-top: 4px; font-weight: 700; }
+.detail--strong .detail__verdict { color: var(--strong); }
+.detail--good .detail__verdict { color: var(--good); }
+.detail--routine .detail__verdict { color: var(--routine); }
+
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+footer p { margin: 0 0 6px; }
+
+@media (max-width: 600px) {
+  body { padding: 0 14px 40px; }
+  h1 { font-size: 22px; }
+  .deals { grid-template-columns: 1fr; }
+  .detail dl { grid-template-columns: 1fr; gap: 2px; }
+  .detail dt { margin-top: 10px; }
+}
